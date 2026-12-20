@@ -39,7 +39,7 @@ jobs:
         persist-credentials: false
 
     - name: Setup PHP
-      uses: shivammathur/setup-php@e8d43d139fbfbe401c32ef3a3a32e14075f20122 # main after 2.40.0 (PHP 8.6 stable)
+      uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # main after 2.40.0 (PHP 8.6 stable)
       with:
         php-version: ${{ matrix.php }}
         extensions: mbstring, soap, openssl
@@ -124,7 +124,7 @@ jobs:
         persist-credentials: false
 
     - name: Setup PHP
-      uses: shivammathur/setup-php@e8d43d139fbfbe401c32ef3a3a32e14075f20122 # main after 2.40.0 (PHP 8.6 stable)
+      uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # main after 2.40.0 (PHP 8.6 stable)
       with:
         php-version: '8.4'
         extensions: mbstring, soap, openssl
@@ -149,7 +149,7 @@ jobs:
         persist-credentials: false
 
     - name: Setup PHP
-      uses: shivammathur/setup-php@e8d43d139fbfbe401c32ef3a3a32e14075f20122 # main after 2.40.0 (PHP 8.6 stable)
+      uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # main after 2.40.0 (PHP 8.6 stable)
       with:
         php-version: '8.4'
         extensions: mbstring, soap, openssl
@@ -174,7 +174,7 @@ jobs:
         persist-credentials: false
 
     - name: Setup PHP
-      uses: shivammathur/setup-php@e8d43d139fbfbe401c32ef3a3a32e14075f20122 # main after 2.40.0 (PHP 8.6 stable)
+      uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # main after 2.40.0 (PHP 8.6 stable)
       with:
         php-version: '8.4'
         extensions: mbstring, soap, openssl
@@ -199,7 +199,7 @@ jobs:
         persist-credentials: false
 
     - name: Setup PHP
-      uses: shivammathur/setup-php@e8d43d139fbfbe401c32ef3a3a32e14075f20122 # main after 2.40.0 (PHP 8.6 stable)
+      uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # main after 2.40.0 (PHP 8.6 stable)
       with:
         php-version: '8.4'
         extensions: soap
@@ -224,7 +224,7 @@ jobs:
         persist-credentials: false
 
     - name: Setup PHP
-      uses: shivammathur/setup-php@e8d43d139fbfbe401c32ef3a3a32e14075f20122 # main after 2.40.0 (PHP 8.6 stable)
+      uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # main after 2.40.0 (PHP 8.6 stable)
       with:
         php-version: '8.6'
         extensions: mbstring, soap, openssl
